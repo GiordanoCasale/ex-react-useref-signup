@@ -1,0 +1,49 @@
+.form-container {
+  max-width: 400px;
+  margin: 0 auto;
+}
+
+.form-title {
+  text-align: center;
+}
+
+.form-error {
+  color: red;
+  margin-bottom: 1rem;
+  font-weight: bold;
+}
+
+.form-group {
+  margin-bottom: 1rem;
+}
+
+.form-label {
+  font-weight: bold;
+  display: block;
+  margin-bottom: 0.3rem;
+}
+
+.form-input {
+  width: 100%;
+  padding: 0.3rem;
+  font-size: 1rem;
+  box-sizing: border-box;
+}
+
+.form-button {
+  padding: 0.5rem 1rem;
+  font-size: 1rem;
+  cursor: pointer;
+}
+
+.error-msg {
+  color: red;
+  margin: 0.2rem 0 0;
+  font-size: 0.9rem;
+}
+
+.valid-msg {
+  color: green;
+  margin: 0.2rem 0 0;
+  font-size: 0.9rem;
+}
